@@ -579,11 +579,11 @@
       <div class="path-main">
     <svg class="path-graphic" viewBox="0 0 900 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
       <path d="M40 90 C 200 90, 220 40, 450 60 S 760 90, 860 50" fill="none" stroke="#CCCCCC" stroke-width="10" stroke-linecap="round"/>
-      <path d="M40 90 C 120 90, 160 80, 200 72" fill="none" stroke="#1F4E79" stroke-width="10" stroke-linecap="round"/>
+      <path d="M40 90 C 190.2 90, 217 45.9, 410.2 57.1" fill="none" stroke="#1F4E79" stroke-width="10" stroke-linecap="round"/>
       <g fill="#1F4E79">
-        <circle cx="40" cy="90" r="9"/><circle cx="232" cy="66" r="9" fill="#CCCCCC"/><circle cx="450" cy="60" r="9" fill="#CCCCCC"/><circle cx="660" cy="80" r="9" fill="#CCCCCC"/><circle cx="860" cy="50" r="9" fill="#CCCCCC"/>
+        <circle cx="40" cy="90" r="9"/><circle cx="232" cy="66" r="9"/><circle cx="450" cy="60" r="9" fill="#CCCCCC"/><circle cx="660" cy="80" r="9" fill="#CCCCCC"/><circle cx="860" cy="50" r="9" fill="#CCCCCC"/>
       </g>
-      <g fill="#1F4E79" transform="translate(150,26)">
+      <g fill="#1F4E79" transform="translate(360,11)">
         <g><circle cx="0" cy="0" r="6"/><rect x="-5" y="8" width="10" height="20" rx="4"/><rect x="-5" y="27" width="4" height="14" rx="2" transform="rotate(12 -3 27)"/><rect x="1" y="27" width="4" height="14" rx="2" transform="rotate(-12 3 27)"/></g>
         <g transform="translate(22,4)"><circle cx="0" cy="0" r="6"/><rect x="-5" y="8" width="10" height="20" rx="4"/><rect x="-5" y="27" width="4" height="14" rx="2" transform="rotate(-12 -3 27)"/><rect x="1" y="27" width="4" height="14" rx="2" transform="rotate(12 3 27)"/></g>
         <g transform="translate(44,0)"><circle cx="0" cy="0" r="6"/><rect x="-5" y="8" width="10" height="20" rx="4"/><rect x="-5" y="27" width="4" height="14" rx="2" transform="rotate(12 -3 27)"/><rect x="1" y="27" width="4" height="14" rx="2" transform="rotate(-12 3 27)"/></g>
@@ -762,7 +762,7 @@ const STEPS=[
  {name:'Plan',text:'Using what we learn in the Assess stage to build a maintenance schedule and a budget. Assessments will be based on that budget, covering routine maintenance of the systems and their components, as well as reserves for future repairs and replacement.'},
  {name:'Approve and Roll Out',text:'Presenting the budget to all homeowners at a members\u2019 meeting for approval. Once it\u2019s approved, billing begins and everyone knows what to expect.'},
  {name:'Operate',text:'Keeping the systems maintained on a regular schedule, including inspections, pumping and repairs, with ongoing records, reports, and open meetings.'}];
-const CURRENT=0;
+const CURRENT=1;
 const stepsEl=document.getElementById('steps'), detailEl=document.getElementById('stepDetail');
 function showStep(i){
   [...stepsEl.children].forEach((b,j)=>b.classList.toggle('selected',j===i));
